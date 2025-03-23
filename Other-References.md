@@ -8,6 +8,6 @@ The referenced page is a Markdown document discussing **Event Recovery and Repla
  
  - **Architectural Considerations:** Best practices, design patterns, and tools commonly used in implementing event recovery and replay systems.
  
- For a comprehensive understanding, you can access the full document [here](https://chatgpt.com/share/67adad57-5b84-8009-bc57-77c92049ae8e). 
+For a comprehensive understanding, you can access the full document [here](https://chatgpt.com/share/67adad57-5b84-8009-bc57-77c92049ae8e) and [here](https://chatgpt.com/share/67e04147-5ff8-8009-85bf-b91e867b6e9c)
  
- Additionally, the Perplexity AI [thread](https://www.perplexity.ai/search/linq-data-candidate-take-home-gl6mBTR6Tu.2rDb5bb60vg) on the same topic may offer further insights and discussions.
+Additionally, the Perplexity AI [thread](https://www.perplexity.ai/search/linq-data-candidate-take-home-gl6mBTR6Tu.2rDb5bb60vg) on the same topic may offer further insights and discussions.
